@@ -2,7 +2,7 @@
 
 **Automated ETH Accumulation & Volatility Protection**
 
-> 🏆 Built for the Contract.dev Early Builder Hackathon (November-December 2025)
+> Built for the Contract.dev Early Builder Hackathon (November-December 2025)
 
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
 ![Solidity](https://img.shields.io/badge/Solidity-0.8.20-blue)
